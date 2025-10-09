@@ -156,7 +156,18 @@ def list_statistics(numbers):
 
     # TODO: Implement this function
     # Calculate and return a dictionary with the statistics
-    pass
+    stats_sum = sum(numbers)
+    stats_count = len(numbers)
+    stats_average = stats_sum / stats_count
+    stats_max = max(numbers)
+    stats_min = min(numbers)
+    return {
+        'sum': stats_sum,
+        'average': stats_average,
+        'count': stats_count,
+        'max': stats_max,
+        'min': stats_min
+    }
 
 
 def chunk_list(items, chunk_size):
