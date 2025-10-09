@@ -125,17 +125,22 @@ def delete_contact(contacts, name):
         bool: True if contact was deleted, False if not found
 
     Example:
-        >>> contacts = [{'name': 'Alice', 'phone': '555-0001', 'email': ''}]
-        >>> delete_contact(contacts, 'Alice')
+        '>>> contacts = [{'name': 'Alice', 'phone': '555-0001', 'email': ''}]
+        '>>> delete_contact(contacts, 'Alice')
         True
-        >>> len(contacts)
+        ''>>> len(contacts)
         0
     """
     # TODO: Implement this function
     # Find the contact and remove it from the list
     # Return True if found and deleted, False otherwise
     # Hint: Use enumerate() to get index, then use .pop() to remove
-    pass
+    name_lower = name.lower()
+    for idx, contact in enumerate(contacts):
+        if contact['name'].lower() == name_lower:
+            contacts.pop(idx)
+            return True
+    return False
 
 
 def count_contacts_with_email(contacts):
