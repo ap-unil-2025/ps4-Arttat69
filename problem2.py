@@ -211,10 +211,10 @@ def nested_dict_access(data, keys):
         Value at the nested location, or None if not found
 
     Example:
-        >>> data = {'a': {'b': {'c': 123}}}
-        >>> nested_dict_access(data, ['a', 'b', 'c'])
+        '>>> data = {'a': {'b': {'c': 123}}}
+        '>>> nested_dict_access(data, ['a', 'b', 'c'])
         123
-        >>> nested_dict_access(data, ['a', 'x'])
+        '>>> nested_dict_access(data, ['a', 'x'])
         None
     """
     # TODO: Implement this function
