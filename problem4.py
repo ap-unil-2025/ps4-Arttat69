@@ -217,7 +217,14 @@ def merge_json_files(file1, file2, output_file):
     # 2. If both are lists, combine them
     # 3. Save combined list to output_file
     # 4. Handle cases where files might not exist
-    pass
+    list1 = load_from_json(file1)
+    list2 = load_from_json(file2)
+    if not isinstance(list1, list):
+        list1 = []
+    if not isinstance(list2, list):
+        list2 = []
+    merged = list1 + list2
+    return save_to_json(merged, output_file)
 
 
 def search_json_file(filename, key, value):
@@ -239,7 +246,10 @@ def search_json_file(filename, key, value):
     """
     # TODO: Implement this function
     # Load data and filter items where item[key] == value
-    pass
+    data = load_from_json(filename)
+    if not isinstance(data, list):
+        return []
+    return [item for item in data if isinstance(item, dict) and item.get(key) == value]
 
 
 # Test cases
