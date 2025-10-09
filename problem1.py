@@ -99,7 +99,12 @@ def remove_duplicates(items):
     # TODO: Implement this function
     # Hint: You can use a loop and check if item is already in result list
     # Or convert to set and back to list (but this doesn't preserve order)
-    pass
+    result = []
+    for item in items:
+        if item not in result:
+            result.append(item)
+    return result
+
 
 
 def merge_lists(list1, list2):
@@ -122,7 +127,14 @@ def merge_lists(list1, list2):
     """
     # TODO: Implement this function
     # Hint: Use a loop with index, handle different lengths
-    pass
+    result = []
+    min_len = min(len(list1), len(list2))
+    for i in range(min_len):
+        result.append(list1[i])
+        result.append(list2[i])
+    result.extend(list1[min_len:])
+    result.extend(list2[min_len:])
+    return result
 
 
 def list_statistics(numbers):
