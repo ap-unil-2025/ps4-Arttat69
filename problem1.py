@@ -1,5 +1,5 @@
 """
-Problem 1: List Operations and Comprehensions
+Problem 1 : List Operations and Comprehensions
 Practice working with Python lists - creating, modifying, filtering, and transforming them.
 """
 
