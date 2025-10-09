@@ -23,8 +23,7 @@ def create_student_record(name, age, major, gpa):
     """
     # TODO: Implement this function
     # Return a dictionary with the provided information
-    pass
-
+    return {'name': name, 'age': age, 'major': major, 'gpa': gpa}
 
 def get_value_safely(dictionary, key, default=None):
     """
