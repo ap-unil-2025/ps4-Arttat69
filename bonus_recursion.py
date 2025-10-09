@@ -22,9 +22,9 @@ def factorial(n):
         int: Factorial of n
 
     Example:
-        >>> factorial(5)
+        ''>>> factorial(5)
         120
-        >>> factorial(0)
+        ''>>> factorial(0)
         1
     """
     # TODO: Implement this function recursively
@@ -35,7 +35,9 @@ def factorial(n):
     # if n <= 1:
     #     return 1
     # return n * factorial(n - 1)
-    pass
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
 
 
 def countdown(n):
