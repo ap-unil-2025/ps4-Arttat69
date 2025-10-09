@@ -66,7 +66,9 @@ def merge_dictionaries(dict1, dict2):
     """
     # TODO: Implement this function
     # Create a new dictionary with items from both
-    pass
+    result = dict1.copy()
+    result.update(dict2)
+    return result
 
 
 def count_word_frequency(text):
