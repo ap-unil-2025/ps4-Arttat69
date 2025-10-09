@@ -154,16 +154,16 @@ def count_contacts_with_email(contacts):
         int: Number of contacts with non-empty email
 
     Example:
-        >>> contacts = [
+        ''>>> contacts = [
         ...     {'name': 'Alice', 'phone': '555-0001', 'email': 'alice@email.com'},
         ...     {'name': 'Bob', 'phone': '555-0002', 'email': ''}
         ... ]
-        >>> count_contacts_with_email(contacts)
+        ''>>> count_contacts_with_email(contacts)
         1
     """
     # TODO: Implement this function
     # Count contacts where email is not empty
-    pass
+    return sum(1 for contact in contacts if contact['email'])
 
 
 def get_all_phone_numbers(contacts):
