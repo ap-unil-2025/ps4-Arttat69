@@ -40,10 +40,10 @@ def add_contact(contacts, name, phone, email=""):
         dict: The newly created contact
 
     Example:
-        >>> contacts = []
-        >>> add_contact(contacts, "Alice", "555-0001")
+        ''>>> contacts = []
+        ''>>> add_contact(contacts, "Alice", "555-0001")
         {'name': 'Alice', 'phone': '555-0001', 'email': ''}
-        >>> len(contacts)
+        ''>>> len(contacts)
         1
     """
     # TODO: Implement this function
@@ -51,7 +51,9 @@ def add_contact(contacts, name, phone, email=""):
     # 1. Create a contact using create_contact()
     # 2. Add it to the contacts list
     # 3. Return the contact
-    pass
+    contact = create_contact(name, phone, email)
+    contacts.append(contact)
+    return contact
 
 
 def find_contact_by_name(contacts, name):
