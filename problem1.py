@@ -187,7 +187,7 @@ def chunk_list(items, chunk_size):
     """
     # TODO: Implement this function
     # Hint: Use list slicing in a loop
-    pass
+    return [items[i:i + chunk_size] for i in range(0, len(items), chunk_size)]
 
 
 # Test cases
