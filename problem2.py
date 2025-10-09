@@ -138,7 +138,7 @@ def filter_dictionary(dictionary, keys_to_keep):
     """
     # TODO: Implement this function
     # Loop through keys_to_keep and add them to result if they exist
-    pass
+    return {k: dictionary[k] for k in keys_to_keep if k in dictionary}
 
 
 def group_by_first_letter(words):
