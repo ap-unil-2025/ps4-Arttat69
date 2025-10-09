@@ -19,8 +19,8 @@ def save_to_json(data, filename):
         bool: True if successful, False if error occurred
 
     Example:
-        >>> data = {'name': 'Alice', 'age': 25}
-        >>> save_to_json(data, 'test.json')
+        '>>> data = {'name': 'Alice', 'age': 25}
+        '>>> save_to_json(data, 'test.json')
         True
     """
     # TODO: Implement this function
