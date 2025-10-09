@@ -18,12 +18,12 @@ def create_contact(name, phone, email=""):
         dict: Contact dictionary with keys 'name', 'phone', 'email'
 
     Example:
-        >>> create_contact("Alice", "555-0001", "alice@email.com")
+        ''>>> create_contact("Alice", "555-0001", "alice@email.com")
         {'name': 'Alice', 'phone': '555-0001', 'email': 'alice@email.com'}
     """
     # TODO: Implement this function
     # Return a dictionary with the contact information
-    pass
+    return {'name': name, 'phone': phone, 'email': email}
 
 
 def add_contact(contacts, name, phone, email=""):
