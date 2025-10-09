@@ -118,7 +118,7 @@ def invert_dictionary(dictionary):
     """
     # TODO: Implement this function
     # Create a new dictionary with values as keys and keys as values
-    pass
+    return {value: key for key, value in dictionary.items()}
 
 
 def filter_dictionary(dictionary, keys_to_keep):
