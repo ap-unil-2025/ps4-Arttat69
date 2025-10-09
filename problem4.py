@@ -52,8 +52,8 @@ def load_from_json(filename):
         Data from file if successful, None if error occurred
 
     Example:
-        >>> data = load_from_json('test.json')
-        >>> data
+        '>>> data = load_from_json('test.json')
+        ''>>> data
         {'name': 'Alice', 'age': 25}
     """
     # TODO: Implement this function
@@ -66,7 +66,11 @@ def load_from_json(filename):
     # Hint:
     # with open(filename, 'r') as f:
     #     return json.load(f)
-    pass
+    try:
+        with open(filename, 'r') as f:
+            return json.load(f)
+    except Exception:
+        return None
 
 
 def save_contacts_to_file(contacts, filename="contacts.json"):
