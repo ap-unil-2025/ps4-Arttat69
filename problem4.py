@@ -103,7 +103,10 @@ def load_contacts_from_file(filename="contacts.json"):
     # TODO: Implement this function
     # Use load_from_json() to load contacts
     # If None is returned (file not found), return empty list []
-    pass
+    data = load_from_json(filename)
+    if data is None:
+        return []
+    return data
 
 
 def append_contact_to_file(contact, filename="contacts.json"):
