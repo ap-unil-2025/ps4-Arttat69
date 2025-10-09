@@ -187,7 +187,8 @@ def get_all_phone_numbers(contacts):
     # TODO: Implement this function
     # Extract phone number from each contact
     # Hint: Use list comprehension or a loop
-    pass
+    return [contact['phone'] for contact in contacts]
+
 
 
 def sort_contacts_by_name(contacts):
@@ -201,18 +202,19 @@ def sort_contacts_by_name(contacts):
         list: New list sorted by name
 
     Example:
-        >>> contacts = [
+        ''>>> contacts = [
         ...     {'name': 'Charlie', 'phone': '555-0003', 'email': ''},
         ...     {'name': 'Alice', 'phone': '555-0001', 'email': ''}
         ... ]
-        >>> sorted_contacts = sort_contacts_by_name(contacts)
-        >>> [c['name'] for c in sorted_contacts]
+        ''>>> sorted_contacts = sort_contacts_by_name(contacts)
+        '>>> [c['name'] for c in sorted_contacts]
         ['Alice', 'Charlie']
     """
     # TODO: Implement this function
     # Use sorted() with a key function
     # Hint: sorted(contacts, key=lambda c: c['name'])
-    pass
+    return sorted(contacts, key=lambda c: c['name'])
+
 
 
 def contact_exists(contacts, name):
