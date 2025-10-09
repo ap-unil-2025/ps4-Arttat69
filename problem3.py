@@ -75,7 +75,11 @@ def find_contact_by_name(contacts, name):
     # TODO: Implement this function
     # Loop through contacts and compare names (case-insensitive)
     # Hint: Use .lower() for case-insensitive comparison
-    pass
+    name_lower = name.lower()
+    for contact in contacts:
+        if contact['name'].lower() == name_lower:
+            return contact
+    return None
 
 
 def search_contacts(contacts, search_term):
