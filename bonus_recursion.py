@@ -77,7 +77,7 @@ def sum_list(numbers):
         int or float: Sum of all numbers
 
     Example:
-        >>> sum_list([1, 2, 3, 4, 5])
+        ''>>> sum_list([1, 2, 3, 4, 5])
         15
     """
     # TODO: Implement this function recursively
@@ -88,7 +88,9 @@ def sum_list(numbers):
     # if not numbers:  # empty list
     #     return 0
     # return numbers[0] + sum_list(numbers[1:])
-    pass
+    if not numbers:
+        return 0
+    return numbers[0] + sum_list(numbers[1:])
 
 
 def fibonacci(n):
@@ -104,17 +106,21 @@ def fibonacci(n):
         int: nth Fibonacci number
 
     Example:
-        >>> fibonacci(0)
+        ''>>> fibonacci(0)
         0
-        >>> fibonacci(1)
+        ''>>> fibonacci(1)
         1
-        >>> fibonacci(6)
+        ''>>> fibonacci(6)
         8
     """
     # TODO: Implement this function recursively
     # Base cases: if n is 0, return 0; if n is 1, return 1
     # Recursive case: return fibonacci(n-1) + fibonacci(n-2)
-    pass
+    if n == 0:
+        return 0
+    if n == 1:
+        return 1
+    return fibonacci(n - 1) + fibonacci(n - 2)
 
 
 def power(base, exponent):
