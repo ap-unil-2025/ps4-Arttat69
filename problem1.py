@@ -79,7 +79,7 @@ def find_max_min(numbers):
     """
     # TODO: Implement this function
     # You can use max() and min() built-in functions
-    pass
+    return (max(numbers), min(numbers))
 
 
 def remove_duplicates(items):
