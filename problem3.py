@@ -230,7 +230,8 @@ def contact_exists(contacts, name):
     """
     # TODO: Implement this function
     # Use find_contact_by_name and check if result is not None
-    pass
+    return find_contact_by_name(contacts, name) is not None
+
 
 
 # Test cases
