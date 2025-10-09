@@ -190,7 +190,12 @@ def calculate_grades_average(students):
     # TODO: Implement this function
     # For each student, calculate average of their grades
     # Hint: sum(grades) / len(grades)
-    pass
+    result = {}
+    for student, grades in students.items():
+        if grades:
+            avg = sum(grades) / len(grades)
+            result[student] = round(avg, 2)
+    return result
 
 
 def nested_dict_access(data, keys):
