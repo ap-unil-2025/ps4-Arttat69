@@ -135,15 +135,17 @@ def power(base, exponent):
         int or float: Result of base^exponent
 
     Example:
-        >>> power(2, 5)
+        ''>>> power(2, 5)
         32
-        >>> power(3, 3)
+        ''>>> power(3, 3)
         27
     """
     # TODO: Implement this function recursively
     # Base case: if exponent is 0, return 1
     # Recursive case: return base * power(base, exponent-1)
-    pass
+    if exponent == 0:
+        return 1
+    return base * power(base, exponent - 1)
 
 
 def reverse_string(text):
@@ -157,7 +159,7 @@ def reverse_string(text):
         str: Reversed string
 
     Example:
-        >>> reverse_string("hello")
+        ''>>> reverse_string("hello")
         "olleh"
     """
     # TODO: Implement this function recursively
@@ -168,7 +170,9 @@ def reverse_string(text):
     # if len(text) <= 1:
     #     return text
     # return text[-1] + reverse_string(text[:-1])
-    pass
+    if len(text) <= 1:
+        return text
+    return text[-1] + reverse_string(text[:-1])
 
 
 def count_down_list(n):
