@@ -160,7 +160,12 @@ def group_by_first_letter(words):
     #   - Get first letter
     #   - Add word to the list for that letter
     # Hint: Use .setdefault() or check if key exists
-    pass
+    result = {}
+    for word in words:
+        if word:
+            first = word[0].lower()
+            result.setdefault(first, []).append(word)
+    return result
 
 
 def calculate_grades_average(students):
