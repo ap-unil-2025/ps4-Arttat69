@@ -86,7 +86,8 @@ def save_contacts_to_file(contacts, filename="contacts.json"):
     """
     # TODO: Implement this function
     # Use save_to_json() to save the contacts list
-    pass
+    return save_to_json(contacts, filename)
+
 
 
 def load_contacts_from_file(filename="contacts.json"):
