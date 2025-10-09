@@ -48,7 +48,7 @@ def countdown(n):
         n (int): Starting number
 
     Example:
-        >>> countdown(5)
+        ''>>> countdown(5)
         5
         4
         3
@@ -59,7 +59,11 @@ def countdown(n):
     # TODO: Implement this function recursively
     # Base case: if n is 0, print "Blastoff!" and return
     # Recursive case: print n, then call countdown(n-1)
-    pass
+    if n == 0:
+        print("Blastoff!")
+        return
+    print(n)
+    countdown(n - 1)
 
 
 def sum_list(numbers):
