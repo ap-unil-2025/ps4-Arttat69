@@ -94,18 +94,23 @@ def search_contacts(contacts, search_term):
         list: List of matching contacts
 
     Example:
-        >>> contacts = [
+        ''>>> contacts = [
         ...     {'name': 'Alice Smith', 'phone': '555-0001', 'email': ''},
         ...     {'name': 'Bob Jones', 'phone': '555-0002', 'email': ''}
         ... ]
-        >>> search_contacts(contacts, 'alice')
+        '>>> search_contacts(contacts, 'alice')
         [{'name': 'Alice Smith', 'phone': '555-0001', 'email': ''}]
     """
     # TODO: Implement this function
     # Find contacts where search_term appears in name OR phone
     # Use .lower() for case-insensitive search
     # Hint: Use 'in' operator to check if search_term is in the string
-    pass
+    term = search_term.lower()
+    results = []
+    for contact in contacts:
+        if term in contact['name'].lower() or term in contact['phone'].lower():
+            results.append(contact)
+    return results
 
 
 def delete_contact(contacts, name):
