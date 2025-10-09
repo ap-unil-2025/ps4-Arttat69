@@ -41,7 +41,7 @@ def filter_even_numbers(numbers):
     """
     # TODO: Implement this function
     # You can use a loop or list comprehension
-    pass
+    return [n for n in numbers if n % 2 == 0]
 
 
 def square_numbers(numbers):
@@ -60,7 +60,7 @@ def square_numbers(numbers):
     """
     # TODO: Implement this function
     # Hint: Try a list comprehension!
-    pass
+    return [n ** 2 for n in numbers]
 
 
 def find_max_min(numbers):
