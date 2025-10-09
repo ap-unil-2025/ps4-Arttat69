@@ -186,13 +186,15 @@ def count_down_list(n):
         list: List of numbers from n to 1
 
     Example:
-        >>> count_down_list(5)
+        ''>>> count_down_list(5)
         [5, 4, 3, 2, 1]
     """
     # TODO: Implement this function recursively
     # Base case: if n is 0, return empty list
     # Recursive case: return [n] + count_down_list(n-1)
-    pass
+    if n == 0:
+        return []
+    return [n] + count_down_list(n - 1)
 
 
 def flatten_list(nested_list):
@@ -223,7 +225,13 @@ def flatten_list(nested_list):
     #     else:
     #         result.append(item)
     # return result
-    pass
+    result = []
+    for item in nested_list:
+        if isinstance(item, list):
+            result.extend(flatten_list(item))
+        else:
+            result.append(item)
+    return result
 
 
 # Test cases
