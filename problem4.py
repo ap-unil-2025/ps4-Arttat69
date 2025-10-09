@@ -176,7 +176,23 @@ def get_file_stats(filename):
     # Get file size
     # Load data and check type
     # Return statistics dictionary
-    pass
+    stats = {}
+    if not os.path.exists(filename):
+        return {'exists': False, 'type': 'other', 'count': 0, 'size_bytes': 0}
+
+    stats['exists'] = True
+    stats['size_bytes'] = os.path.getsize(filename)
+    data = load_from_json(filename)
+    if isinstance(data, list):
+        stats['type'] = 'list'
+        stats['count'] = len(data)
+    elif isinstance(data, dict):
+        stats['type'] = 'dict'
+        stats['count'] = len(data.keys())
+    else:
+        stats['type'] = 'other'
+        stats['count'] = 0
+    return stats
 
 
 def merge_json_files(file1, file2, output_file):
