@@ -208,7 +208,7 @@ def flatten_list(nested_list):
         list: Flattened list
 
     Example:
-        >>> flatten_list([1, [2, 3], [4, [5, 6]], 7])
+        ''>>> flatten_list([1, [2, 3], [4, [5, 6]], 7])
         [1, 2, 3, 4, 5, 6, 7]
     """
     # TODO: Implement this function recursively
