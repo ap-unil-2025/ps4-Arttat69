@@ -125,7 +125,9 @@ def append_contact_to_file(contact, filename="contacts.json"):
     # 1. Load existing contacts
     # 2. Add new contact to list
     # 3. Save updated list back to file
-    pass
+    contacts = load_contacts_from_file(filename)
+    contacts.append(contact)
+    return save_to_json(contacts, filename)
 
 
 def backup_file(source_filename, backup_filename):
@@ -141,7 +143,10 @@ def backup_file(source_filename, backup_filename):
     """
     # TODO: Implement this function
     # Load data from source_filename and save to backup_filename
-    pass
+    data = load_from_json(source_filename)
+    if data is None:
+        return False
+    return save_to_json(data, backup_filename)
 
 
 def get_file_stats(filename):
