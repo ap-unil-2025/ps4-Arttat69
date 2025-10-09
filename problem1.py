@@ -21,7 +21,8 @@ def create_number_list(start, end):
     """
     # TODO: Implement this function
     # Hint: Use range() and convert to list
-    pass
+
+    return list(range(start, end + 1))
 
 
 def filter_even_numbers(numbers):
