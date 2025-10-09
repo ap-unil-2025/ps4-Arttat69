@@ -164,7 +164,7 @@ def get_file_stats(filename):
             - 'size_bytes': file size in bytes
 
     Example:
-        >>> get_file_stats('contacts.json')
+        '>>> get_file_stats('contacts.json')
         {'exists': True, 'type': 'list', 'count': 5, 'size_bytes': 1234}
     """
     # TODO: Implement this function
