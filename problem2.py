@@ -92,7 +92,13 @@ def count_word_frequency(text):
     # 2. Remove punctuation (you can use .replace() or import string)
     # 3. Split into words
     # 4. Count each word's frequency
-    pass
+    import string
+    text = text.lower().translate(str.maketrans('', '', string.punctuation))
+    words = text.split()
+    freq = {}
+    for word in words:
+        freq[word] = freq.get(word, 0) + 1
+    return freq
 
 
 def invert_dictionary(dictionary):
