@@ -177,11 +177,11 @@ def get_all_phone_numbers(contacts):
         list: List of phone numbers
 
     Example:
-        >>> contacts = [
+        ''>>> contacts = [
         ...     {'name': 'Alice', 'phone': '555-0001', 'email': ''},
         ...     {'name': 'Bob', 'phone': '555-0002', 'email': ''}
         ... ]
-        >>> get_all_phone_numbers(contacts)
+        ''>>> get_all_phone_numbers(contacts)
         ['555-0001', '555-0002']
     """
     # TODO: Implement this function
