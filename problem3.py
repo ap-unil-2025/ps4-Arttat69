@@ -68,8 +68,8 @@ def find_contact_by_name(contacts, name):
         dict or None: The contact if found, None otherwise
 
     Example:
-        >>> contacts = [{'name': 'Alice', 'phone': '555-0001', 'email': ''}]
-        >>> find_contact_by_name(contacts, 'alice')
+        '>>> contacts = [{'name': 'Alice', 'phone': '555-0001', 'email': ''}]
+        '>>> find_contact_by_name(contacts, 'alice')
         {'name': 'Alice', 'phone': '555-0001', 'email': ''}
     """
     # TODO: Implement this function
